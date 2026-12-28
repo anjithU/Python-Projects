@@ -30,7 +30,7 @@ print()
 def subsets(items):
     result = []
     for r in range(len(items) +1):
-        for group in combinations(items, 2):
+        for group in combinations(items, r):
             result.append(set(group))
     return result
 
